@@ -1,0 +1,6 @@
+# Mantém quebras de linha LF nos scripts shell e wordlists (para rodarem no Linux/Kali)
+*.sh text eol=lf
+*.txt text eol=lf
+
+# Normaliza o restante automaticamente
+* text=auto

@@ -1,0 +1,12 @@
+msfadmin
+admin
+user
+service
+postgres
+root
+sys
+klog
+ftp
+guest
+anonymous
+test

@@ -1,0 +1,7 @@
+# Logs reais do Medusa (contêm resultados do seu ambiente) — descomente se não quiser versioná-los
+# logs/*.log
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+*.swp
